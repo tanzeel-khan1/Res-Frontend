@@ -9,6 +9,9 @@
     "lint": "eslint .",
     "preview": "vite preview"
   },
+  "overrides": {
+    "tar": "^8.1.8"
+  },
   "dependencies": {
     "@react-google-maps/api": "^2.20.8",
     "@react-three/drei": "^10.7.7",
